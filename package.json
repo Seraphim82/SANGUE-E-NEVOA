@@ -28,7 +28,7 @@
   },
   "license": "MIT",
   "overrides": {
-    "minimatch": "^11.0.5"
+    "minimatch": "^11.0.10"
   },
   "engines": {
     "node": ">=20"

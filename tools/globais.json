@@ -209,6 +209,7 @@
   "tamVivo": "writable",
   "test": "writable",
   "testHint": "writable",
+  "textoPuro": "writable",
   "thumbSrc": "writable",
   "tipHTML": "writable",
   "title": "writable",
